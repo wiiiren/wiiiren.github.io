@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tan Wei Ren | Data Science Portfolio</title>
+  <meta name="description" content="Tan Wei Ren is a Data Science student at Universiti Malaya working on machine learning, knowledge tracing and LLM agents.">
+  <meta name="author" content="Tan Wei Ren">
+  <meta name="theme-color" content="#F3F3EF">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tan Wei Ren | Data Science Portfolio">
+  <meta property="og:description" content="Data Science student at Universiti Malaya. Projects, skills, education and contact details.">
+  <meta property="og:url" content="https://wiiiren.github.io/">
+  <meta property="og:image" content="https://wiiiren.github.io/images/profile.jpg">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ Header / navigation ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="#home" aria-label="Tan Wei Ren, back to top">WR<span class="accent">.</span></a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+      <label for="nav-toggle" class="menu-btn" aria-hidden="true">
+        <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 1. Home ============ -->
+    <section id="home" class="hero container" aria-labelledby="home-title">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="status-pill"><span class="dot" aria-hidden="true"></span>Open to internships</p>
+          <h1 id="home-title" class="hero-name">Tan Wei Ren<span class="accent">.</span></h1>
+          <p class="hero-intro">Data Science student at Universiti Malaya. I clean, explore and model data to find the patterns behind it, and I use Spark and Hadoop when the datasets get too big for one machine.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#projects">View projects
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <figure class="hero-photo">
+          <img src="images/profile.jpg" width="960" height="1200" alt="Portrait of Tan Wei Ren in a black suit">
+          <figcaption><span>Kuala Lumpur, MY</span><span>UTC+8</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Scrolling topic strip. The second list is a copy so the loop is seamless. -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <ul class="marquee-group">
+          <li>Machine Learning</li>
+          <li>Deep Learning</li>
+          <li>Natural Language Processing</li>
+          <li>LLM Agents</li>
+          <li>Knowledge Tracing</li>
+          <li>Data Mining</li>
+          <li>Statistical Modelling</li>
+          <li>Data Visualization</li>
+          <li>Soft Computing</li>
+          <li>Big Data Analytics</li>
+        </ul>
+        <ul class="marquee-group" aria-hidden="true">
+          <li>Machine Learning</li>
+          <li>Deep Learning</li>
+          <li>Natural Language Processing</li>
+          <li>LLM Agents</li>
+          <li>Knowledge Tracing</li>
+          <li>Data Mining</li>
+          <li>Statistical Modelling</li>
+          <li>Data Visualization</li>
+          <li>Soft Computing</li>
+          <li>Big Data Analytics</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ 2. About me ============ -->
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <p class="eyebrow">01 / About me</p>
+      <h2 id="about-title" class="section-title">I like turning messy data into something people can use.</h2>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a third-year student in the Faculty of Computer Science &amp; Information Technology at Universiti Malaya, majoring in Data Science. Most of my coursework is about how data is stored, processed and served at scale.</p>
+          <p>I enjoy the whole path from raw files to a working result. That means writing jobs that crunch large datasets, designing the tables they land in, and putting the output somewhere other people can reach it. Outside class I'm into sports, foreign languages and Formula 1.</p>
+        </div>
+
+        <aside class="facts-card" aria-label="Quick facts">
+          <dl class="facts">
+            <dt>Studying</dt><dd>Computer Science (Data Science), UM</dd>
+            <dt>Year</dt><dd>3rd year, Semester 1</dd>
+            <dt>Based in</dt><dd>Kuala Lumpur, Malaysia</dd>
+            <dt>Languages</dt><dd>English, Malay, Mandarin Chinese</dd>
+          </dl>
+          <div class="facts-interests">
+            <p class="facts-label" id="interests-label">Interests</p>
+            <ul class="chips" aria-labelledby="interests-label">
+              <li class="chip">Big data</li>
+              <li class="chip">Artificial intelligence</li>
+              <li class="chip">Data engineering</li>
+              <li class="chip">Web development</li>
+              <li class="chip">Machine learning</li>
+              <li class="chip">UI/UX design</li>
+              <li class="chip">Maths &amp; Statistics</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ 3. Technical skills ============ -->
+    <section id="skills" class="section section--ruled" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="eyebrow">02 / Technical skills</p>
+        <h2 id="skills-title" class="section-title">The tools I use.</h2>
+
+        <div class="bento">
+          <article class="card card--wide span-2">
+            <div class="card-head">
+              <h3 class="card-title">Programming languages</h3>
+              <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+            </div>
+            <ul class="chips">
+              <li class="chip chip--outline chip--lg">Python</li>
+              <li class="chip chip--outline chip--lg">SQL / HiveQL</li>
+              <li class="chip chip--outline chip--lg">Java</li>
+              <li class="chip chip--outline chip--lg">JavaScript</li>
+              <li class="chip chip--outline chip--lg">HTML &amp; CSS</li>
+            </ul>
+          </article>
+
+          <article class="card card--accent span-2 tall">
+            <div class="card-head">
+              <h3 class="card-title">Data science &amp; machine learning</h3>
+              <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></svg>
+            </div>
+            <ul class="skill-rows">
+              <li><span class="skill-name">pandas &amp; NumPy</span><span class="skill-note">Data cleaning &amp; wrangling</span></li>
+              <li><span class="skill-name">scikit-learn</span><span class="skill-note">Classical ML models</span></li>
+              <li><span class="skill-name">pyKT</span><span class="skill-note">Knowledge tracing: DKT, SAKT, AKT</span></li>
+              <li><span class="skill-name">LLM agents</span><span class="skill-note">Tool use &amp; prompting</span></li>
+              <li><span class="skill-name">NetworkX</span><span class="skill-note">Graph analysis</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.5-9.97A6 6 0 0 1 18 8a4.5 4.5 0 0 1-.5 10H7z"/></svg>
+            <h3 class="card-title">Apps &amp; deployment</h3>
+            <ul class="card-list">
+              <li>Streamlit</li>
+              <li>Git &amp; GitHub</li>
+              <li>GitHub Pages</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <svg class="card-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
+            <h3 class="card-title">Software tools</h3>
+            <ul class="card-list">
+              <li>Jupyter &amp; Google Colab</li>
+              <li>VS Code</li>
+              <li>draw.io</li>
+            </ul>
+          </article>
+
+          <article class="card card--wide span-2">
+            <div class="card-head">
+              <h3 class="card-title">Big data &amp; distributed systems</h3>
+              <svg class="card-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+            </div>
+            <ul class="chips">
+              <li class="chip">Hadoop (HDFS, MapReduce)</li>
+              <li class="chip">Apache Spark</li>
+              <li class="chip">Hive</li>
+              <li class="chip">HBase</li>
+            </ul>
+          </article>
+
+          <article class="card card--dark span-2">
+            <h3 class="card-title">Beyond code</h3>
+            <ul class="chips">
+              <li class="chip chip--dark">Club leadership</li>
+              <li class="chip chip--dark">Technical writing</li>
+              <li class="chip chip--dark">Presenting</li>
+              <li class="chip chip--dark">Project management</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. Projects ============ -->
+    <section id="projects" class="section section--ruled" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">03 / Projects</p>
+            <h2 id="projects-title" class="section-title">Selected work.</h2>
+          </div>
+          <a class="link-arrow" href="https://github.com/wiiiren">All repositories on GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+
+        <div class="projects">
+          <!-- Project 01 -->
+          <article class="project">
+            <img class="project-media project-media--figure" src="images/llm-tutor-agent.png" width="1758" height="1932" loading="lazy"
+                 alt="Diagram of the LLM tutor agent loop: diagnose, plan, teach, assess and reflect, linked to a question bank and a knowledge-tracing learner model">
+            <div class="project-body">
+              <p class="project-meta">01 · 2026 · Final-year project</p>
+              <h3 class="project-title">Knowledge-tracing LLM tutor for primary school maths</h3>
+              <p>My WIH3001 Data Science Project. A learner model estimates how well a child knows each of 865 maths concepts from their past answers. An LLM tutor agent reads those estimates to pick the next question and give step-by-step hints, and it never gives away the answer before the child has tried.</p>
+              <p>The data is XES3G5M: about 5.5 million answers from 18,066 students. I'm comparing five learner models (logistic regression, BKT, DKT, SAKT and AKT) by AUC.</p>
+              <p class="project-status"><span class="dot" aria-hidden="true"></span>In progress · Supervisor: Dr. Kasturi Dewi Varathan</p>
+              <ul class="tags" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">Knowledge tracing</li>
+                <li class="tag">LLM agents</li>
+                <li class="tag">pyKT</li>
+                <li class="tag">Streamlit</li>
+                <li class="tag">SQLite</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/wiiiren/WIH3001_LLM_Tutor">View code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project project--reverse">
+            <div class="project-media mock-browser" role="img" aria-label="Preview of this portfolio in a browser window">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">wiiiren.github.io</span></div>
+              <div class="mock-page">
+                <div class="mock-nav"><b>WR<span class="accent">.</span></b><i></i><i></i><i></i></div>
+                <div class="mock-hero">
+                  <div class="mock-copy">
+                    <div class="mock-name">Tan Wei Ren<span class="accent">.</span></div>
+                    <div class="mock-line"></div>
+                    <div class="mock-line mock-line--short"></div>
+                  </div>
+                  <img src="images/profile.jpg" alt="" loading="lazy">
+                </div>
+                <div class="mock-strip"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta">02 · 2026 · Personal</p>
+              <h3 class="project-title">Cloud-hosted portfolio</h3>
+              <p>This site. I designed it and built it in plain HTML and CSS so it works on any screen. It's hosted on GitHub Pages, so every push to the main branch goes live without me running a server.</p>
+              <ul class="tags" aria-label="Technologies">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">GitHub Pages</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/wiiiren/wiiiren.github.io">View code ↗</a>
+                <a href="https://wiiiren.github.io/">Live site ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project">
+            <div class="project-media terminal" role="img" aria-label="PySpark word-count code and the top words it outputs">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">wordcount.py</span></div>
+<pre aria-hidden="true"><span class="t-kw">from</span> pyspark <span class="t-kw">import</span> SparkContext
+
+sc = SparkContext(<span class="t-str">"local"</span>, <span class="t-str">"WordCount"</span>)
+counts = (sc.textFile(<span class="t-str">"input.txt"</span>)
+    .flatMap(<span class="t-kw">lambda</span> line: line.split())
+    .map(<span class="t-kw">lambda</span> word: (word, 1))
+    .reduceByKey(<span class="t-kw">lambda</span> a, b: a + b)
+    .sortBy(<span class="t-kw">lambda</span> pair: pair[1], ascending=<span class="t-kw">False</span>))
+
+<span class="t-ok">$</span> spark-submit wordcount.py
+<span class="t-dim">spark    7
+data     5
+python   4</span></pre>
+            </div>
+            <div class="project-body">
+              <p class="project-meta">03 · 2026 · Coursework</p>
+              <h3 class="project-title">Word count with Apache Spark</h3>
+              <p>A WIH3003 lab in PySpark. I set up a Spark environment, worked with RDDs, and built a word-count job that reads a text file, splits it into words, counts them with map and reduceByKey, and ranks them by frequency.</p>
+              <ul class="tags" aria-label="Technologies">
+                <li class="tag">Apache Spark</li>
+                <li class="tag">PySpark</li>
+                <li class="tag">Python</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. Education ============ -->
+    <section id="education" class="section section--ruled" aria-labelledby="education-title">
+      <div class="container">
+        <p class="eyebrow">04 / Education</p>
+        <h2 id="education-title" class="section-title">Where I've studied.</h2>
+
+        <div class="edu-row">
+          <p class="edu-when">2024 — Present</p>
+          <div>
+            <h3 class="edu-title">Bachelor of Computer Science (Data Science)</h3>
+            <p class="edu-where">Universiti Malaya, Faculty of Computer Science &amp; Information Technology, Kuala Lumpur</p>
+          </div>
+          <div class="edu-detail">
+            <p><strong>CGPA:</strong> 3.85 / 4.00 · <strong>Expected graduation:</strong> 2028</p>
+            <ul class="chips" aria-label="Relevant coursework">
+              <li class="chip chip--outline">Big Data Applications &amp; Analytics</li>
+              <li class="chip chip--outline">Data Science &amp; Machine Learning</li>
+              <li class="chip chip--outline">Database Systems</li>
+              <li class="chip chip--outline">Business Analytics</li>
+              <li class="chip chip--outline">Data Visualization</li>
+              <li class="chip chip--outline">Soft Computing</li>
+              <li class="chip chip--outline">Natural Language Processing</li>
+              <li class="chip chip--outline">Data Mining &amp; Warehousing</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <p class="edu-when">2022 — 2023</p>
+          <div>
+            <h3 class="edu-title">Cambridge A-Levels</h3>
+            <p class="edu-where">INTI International College Penang, Penang</p>
+          </div>
+          <div class="edu-detail">
+            <p><strong>Results:</strong> 2A*, 1A, 1B</p>
+            <ul class="chips" aria-label="Subjects">
+              <li class="chip chip--outline">Physics</li>
+              <li class="chip chip--outline">Chemistry</li>
+              <li class="chip chip--outline">Mathematics</li>
+              <li class="chip chip--outline">Further Mathematics</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="edu-row">
+          <p class="edu-when">Achievements</p>
+          <div>
+            <h3 class="edu-title">Dean's List</h3>
+            <p class="edu-where">Universiti Malaya, four semesters in a row.</p>
+          </div>
+          <div class="edu-detail">
+            <ul class="plain">
+              <li>Semester 1 &amp; 2, Academic year 2024/2025</li>
+              <li>Semester 1 &amp; 2, Academic year 2025/2026</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. Contact ============ -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="eyebrow">05 / Contact</p>
+        <h2 id="contact-title" class="contact-title">Let's work<br>together<span class="accent">.</span></h2>
+        <a class="contact-email" href="mailto:raymondtanwr@gmail.com">raymondtanwr@gmail.com</a>
+
+        <ul class="contact-list">
+          <li>
+            <a class="contact-item" href="https://www.linkedin.com/in/wiiiren" target="_blank" rel="noopener">
+              <span class="contact-label">LinkedIn</span><span class="contact-value">linkedin.com/in/wiiiren ↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-item" href="https://github.com/wiiiren" target="_blank" rel="noopener">
+              <span class="contact-label">GitHub</span><span class="contact-value">github.com/wiiiren ↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-item" href="tel:+60194631776">
+              <span class="contact-label">Phone</span><span class="contact-value">+60 19-463 1776</span>
+            </a>
+          </li>
+          <li>
+            <div class="contact-item">
+              <span class="contact-label">Location</span><span class="contact-value">Kuala Lumpur, Malaysia</span>
+            </div>
+          </li>
+        </ul>
+
+        <footer class="site-footer">
+          <span>© 2026 Tan Wei Ren</span>
+          <span>Built with HTML &amp; CSS · Hosted on GitHub Pages</span>
+          <a href="#home">Back to top ↑</a>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
